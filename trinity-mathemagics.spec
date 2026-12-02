@@ -18,9 +18,9 @@
 Name:			trinity-%{tde_pkg}
 Summary:		Mathemagics is a RPN Calculator.
 Version:		14.1.6
-Release:		1
+Release:		2
 Group:			Applications/Utilities
-URL:			http://www.trinitydesktop.org/
+URL:			https://www.trinitydesktop.org/
 
 License:		GPLv2+
 
